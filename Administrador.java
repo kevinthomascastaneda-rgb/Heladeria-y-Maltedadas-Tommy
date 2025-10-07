@@ -38,10 +38,10 @@ public class Administrador {
         Heladeria h = buscarHeladeria(id);
         if (h != null) {
             h.setDireccion(nuevaDireccion);
-            System.out.println("✅ Heladería ID " + id + " actualizada a: " + nuevaDireccion);
+            System.out.println(" Heladería ID " + id + " actualizada a: " + nuevaDireccion);
             return true;
         }
-        System.out.println("❌ Error: Heladería con ID " + id + " no encontrada para editar.");
+        System.out.println(" Error: Heladería con ID " + id + " no encontrada para editar.");
         return false;
     }
 
@@ -56,4 +56,5 @@ public class Administrador {
         System.out.println(" Error: Heladería con ID " + id + " no encontrada para eliminar.");
         return false;
     }
+
 }
